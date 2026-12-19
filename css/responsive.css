@@ -1,0 +1,20 @@
+/* THE ROYAL VEG KITCHEN - Responsive Stylesheet */
+@media (max-width: 1100px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+  .hamburger { display: grid; }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .grid-2 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .grid-4, .grid-3, .footer-grid { grid-template-columns: 1fr; }
+  .hero { min-height: 70vh; padding: 56px 0; }
+  .section { padding: 48px 0; }
+  .cart-table { display: block; overflow-x: auto; }
+  .top-bar .container { justify-content: center; text-align: center; }
+}
