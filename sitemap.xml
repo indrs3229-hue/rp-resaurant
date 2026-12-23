@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <url>
+        <loc>https://rp-resaurant.vercel.app/</loc>
+    </url>
+
+  
+    <url>
+        <loc>https://rp-resaurant.vercel.app/menu.html</loc>
+    </url>
+<url>
+        <loc>https://rp-resaurant.vercel.app/offers.html</loc>
+    </url>
+<url>
+        <loc>https://rp-resaurant.vercel.app/gallery.html</loc>
+    </url>
+    <url>
+        <loc>https://rp-resaurant.vercel.app/chefs.html</loc>
+    </url> 
+    <url>
+        <loc>https://rp-resaurant.vercel.app/reservation.html</loc>
+    </url>
+    <url>
+        <loc>https://rp-resaurant.vercel.app/reviews.html</loc>
+    </url><url>
+        <loc>https://rp-resaurant.vercel.app/contac.html</loc>
+    </url>
+</urlset>
