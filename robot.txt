@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rp-resaurant.vercel.app/sitemap.xml
